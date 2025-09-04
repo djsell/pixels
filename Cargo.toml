@@ -24,10 +24,10 @@ bytemuck = "1.12"
 raw-window-handle = "0.6"
 thiserror = "1.0"
 ultraviolet = "0.9"
-wgpu = "22.0"
+wgpu = "24.0"
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-wgpu = { version = "0.19", features = ["webgl"] }
+wgpu = { version = "24.0", features = ["webgl"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 pollster = "0.3"
@@ -37,8 +37,4 @@ pixels-mocks = { path = "internals/pixels-mocks" }
 winit = "0.29"
 
 [workspace]
-members = [
-    "examples/*",
-    "internals/*",
-    "run-wasm",
-]
+members = ["internals/*", "run-wasm"]
